@@ -1,0 +1,26 @@
+<idea-plugin>
+    <id>com.github.skrumpey.localhistoryextractor</id>
+    <name>LocalHistoryExtractor</name>
+    <vendor>skrumpey</vendor>
+
+    <depends>com.intellij.modules.platform</depends>
+
+    <dependencies>
+        <module name="intellij.platform.lvcs.impl"></module>
+    </dependencies>
+    <resource-bundle>messages.MyBundle</resource-bundle>
+
+    <extensions defaultExtensionNs="com.intellij">
+        <toolWindow factoryClass="com.github.skrumpey.localhistoryextractor.toolWindow.MyToolWindowFactory" id="MyToolWindow"/>
+        <postStartupActivity implementation="com.github.skrumpey.localhistoryextractor.startup.MyProjectActivity" />
+    </extensions>
+
+    <actions>
+        <action class="com.github.skrumpey.localhistoryextractor.ExtractorClass"
+                id="com.github.skrumpey.localhistoryextractor.ExtractorClass"
+                text="Extract Local History">
+            <add-to-group group-id="EditorPopupMenu" anchor="last"/>
+            <add-to-group group-id="ProjectViewPopupMenu" anchor="last"/>
+        </action>
+    </actions>
+</idea-plugin>

@@ -1,0 +1,24 @@
+# Gradle
+.gradle/
+build/
+
+# IDEs
+.idea/
+*.iml
+*.iws
+
+# IntelliJ Platform Plugin
+.intellijPlatform/
+.qodana/
+
+# Kotlin / Java
+.kotlin/
+out/
+
+# Environment / Configs (to prevent accidental leaks)
+local.properties
+.env
+
+# OS specific
+.DS_Store
+Thumbs.db
